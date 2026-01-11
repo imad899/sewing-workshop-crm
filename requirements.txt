@@ -1,0 +1,11 @@
+# Sewing Workshop CRM - Dependencies
+# Install with: pip install -r requirements.txt
+
+# GUI Framework
+PyQt5>=5.15.0
+
+# For building executable (development only)
+pyinstaller>=6.0.0
+
+# Optional: For creating Windows installer
+# pywin32>=305  # Uncomment on Windows

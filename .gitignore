@@ -1,0 +1,50 @@
+# =============================================================================
+# Sewing Workshop CRM - Git Ignore File
+# =============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# PyInstaller build files
+build/
+dist/
+*.spec.bak
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Database files (users should generate their own)
+*.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Installer outputs
+installers/
+*.AppImage
+appimagetool-*.AppImage
+
+# Temporary files
+tmp_*
+*.tmp
+*.bak
